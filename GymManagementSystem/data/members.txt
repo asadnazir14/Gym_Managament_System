@@ -1,4 +1,0 @@
-1|Ardaa|ardaa@rma.com|+923109092105|2007-01-10|Monthly|2026-12-04
-2|Haseeb|haseeb@gmail.com|+923109092190|2002-01-10|Yearly|2026-12-04
-3|Nouman Karim|Nouman@gmail.com|03123456789|2004-11-19|Student|2026-12-04
-4|Alishan|alishan@gmail.com|03161853020|2005-01-12|Student|2026-12-05
