@@ -1,6 +1,6 @@
 # Gym Management System
 
-SDA Assignment 5 - BS (CS 3B), Fall 2026 - Scenario: **Gym Management System**
+SDA Assignment 5 - BS (CS 3A), Fall 2026 - Scenario: **Gym Management System**
 A Java Swing desktop application that implements the design decisions from Assignment 4
 (SRP, OCP, modular design, role-based login, three-tier architecture, iterative development).
 
